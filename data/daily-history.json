@@ -2884,8 +2884,8 @@
     "2026-12-04": {
       "date": "2026-12-04",
       "firstScanAt": "2026-12-03T21:54:17.946Z",
-      "lastScanAt": "2026-12-03T21:54:17.946Z",
-      "scanCount": 1,
+      "lastScanAt": "2026-12-04T11:21:42.267Z",
+      "scanCount": 2,
       "changes": [
         {
           "type": "tracked-repo-updated",
@@ -2894,6 +2894,14 @@
           "category": "Flow Designer",
           "detectedAt": "2026-12-03T21:54:17.946Z",
           "detail": "Repository pushed date changed from 2026-10-23T12:37:33Z to 2026-12-03T11:58:33Z."
+        },
+        {
+          "type": "tracked-repo-updated",
+          "title": "a2aproject/A2A",
+          "source": "https://github.com/a2aproject/A2A",
+          "category": "MCP",
+          "detectedAt": "2026-12-04T11:21:42.267Z",
+          "detail": "Repository pushed date changed from 2026-12-01T17:38:47Z to 2026-12-04T06:50:43Z."
         }
       ]
     }
