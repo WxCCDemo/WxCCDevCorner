@@ -2920,6 +2920,22 @@
           "detail": "Repository pushed date changed from 2026-11-30T11:38:29Z to 2026-12-05T03:57:33Z."
         }
       ]
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "firstScanAt": "2026-12-06T03:37:00.647Z",
+      "lastScanAt": "2026-12-06T03:37:00.647Z",
+      "scanCount": 1,
+      "changes": [
+        {
+          "type": "tracked-repo-updated",
+          "title": "modelcontextprotocol/servers",
+          "source": "https://github.com/modelcontextprotocol/servers",
+          "category": "Tracked Repo",
+          "detectedAt": "2026-12-06T03:37:00.647Z",
+          "detail": "Repository pushed date changed from 2026-12-05T03:57:33Z to 2026-12-05T09:05:23Z."
+        }
+      ]
     }
   }
 }
