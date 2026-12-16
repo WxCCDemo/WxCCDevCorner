@@ -3075,8 +3075,8 @@
     "2026-12-16": {
       "date": "2026-12-16",
       "firstScanAt": "2026-12-15T16:18:51.968Z",
-      "lastScanAt": "2026-12-15T16:18:51.968Z",
-      "scanCount": 1,
+      "lastScanAt": "2026-12-16T10:00:52.260Z",
+      "scanCount": 2,
       "changes": [
         {
           "type": "tracked-repo-updated",

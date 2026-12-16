@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:18:51.968Z",
+  "generatedAt": "2026-12-16T10:00:52.260Z",
   "repos": {
     "WebexSamples/webex-contact-center-api-samples": {
       "id": 460134251,
@@ -11,7 +11,7 @@
       "pushedAt": "2026-11-22T19:01:40Z",
       "updatedAt": "2026-11-19T14:58:37Z",
       "stars": 67,
-      "forks": 48,
+      "forks": 49,
       "language": "CSS",
       "topics": [
         "api",
@@ -310,9 +310,9 @@
       "description": "Model Context Protocol Reference Servers",
       "url": "https://github.com/modelcontextprotocol/servers",
       "pushedAt": "2026-12-13T09:08:17Z",
-      "updatedAt": "2026-12-15T16:10:27Z",
-      "stars": 92907,
-      "forks": 12076,
+      "updatedAt": "2026-12-16T09:55:18Z",
+      "stars": 92925,
+      "forks": 12080,
       "language": "TypeScript",
       "topics": [],
       "categories": [],
@@ -369,8 +369,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "url": "https://github.com/a2aproject/A2A",
       "pushedAt": "2026-12-15T13:28:24Z",
-      "updatedAt": "2026-12-15T09:28:13Z",
-      "stars": 26971,
+      "updatedAt": "2026-12-16T09:18:28Z",
+      "stars": 26981,
       "forks": 2757,
       "language": "Shell",
       "topics": [
