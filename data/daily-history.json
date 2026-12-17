@@ -3087,6 +3087,22 @@
           "detail": "Repository pushed date changed from 2026-12-14T03:33:59Z to 2026-12-15T13:28:24Z."
         }
       ]
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "firstScanAt": "2026-12-17T02:55:45.386Z",
+      "lastScanAt": "2026-12-17T02:55:45.386Z",
+      "scanCount": 1,
+      "changes": [
+        {
+          "type": "tracked-repo-updated",
+          "title": "a2aproject/A2A",
+          "source": "https://github.com/a2aproject/A2A",
+          "category": "MCP",
+          "detectedAt": "2026-12-17T02:55:45.386Z",
+          "detail": "Repository pushed date changed from 2026-12-15T13:28:24Z to 2026-12-16T11:10:35Z."
+        }
+      ]
     }
   }
 }

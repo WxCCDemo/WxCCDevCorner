@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T10:00:52.260Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T02:55:45.386Z",
+  "date": "2026-12-17",
   "mode": "daily",
-  "scanCount": 2,
-  "firstScanAt": "2026-12-15T16:18:51.968Z",
-  "lastScanAt": "2026-12-16T10:00:52.260Z",
-  "newThisRun": 0,
+  "scanCount": 1,
+  "firstScanAt": "2026-12-17T02:55:45.386Z",
+  "lastScanAt": "2026-12-17T02:55:45.386Z",
+  "newThisRun": 1,
   "summary": {
     "newRepos": 0,
     "updatedTrackedRepos": 1,
@@ -17,11 +17,20 @@
       "title": "a2aproject/A2A",
       "source": "https://github.com/a2aproject/A2A",
       "category": "MCP",
-      "detectedAt": "2026-12-15T16:18:51.968Z",
-      "detail": "Repository pushed date changed from 2026-12-14T03:33:59Z to 2026-12-15T13:28:24Z."
+      "detectedAt": "2026-12-17T02:55:45.386Z",
+      "detail": "Repository pushed date changed from 2026-12-15T13:28:24Z to 2026-12-16T11:10:35Z."
     }
   ],
-  "runChanges": [],
+  "runChanges": [
+    {
+      "type": "tracked-repo-updated",
+      "title": "a2aproject/A2A",
+      "source": "https://github.com/a2aproject/A2A",
+      "category": "MCP",
+      "detectedAt": "2026-12-17T02:55:45.386Z",
+      "detail": "Repository pushed date changed from 2026-12-15T13:28:24Z to 2026-12-16T11:10:35Z."
+    }
+  ],
   "scanErrors": [],
   "trackedRepos": [
     {
@@ -333,9 +342,9 @@
       "description": "Model Context Protocol Reference Servers",
       "url": "https://github.com/modelcontextprotocol/servers",
       "pushedAt": "2026-12-13T09:08:17Z",
-      "updatedAt": "2026-12-16T09:55:18Z",
-      "stars": 92925,
-      "forks": 12080,
+      "updatedAt": "2026-12-17T02:44:05Z",
+      "stars": 92946,
+      "forks": 12083,
       "language": "TypeScript",
       "topics": [],
       "categories": [],
@@ -391,10 +400,10 @@
       "owner": "a2aproject",
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "url": "https://github.com/a2aproject/A2A",
-      "pushedAt": "2026-12-15T13:28:24Z",
-      "updatedAt": "2026-12-16T09:18:28Z",
-      "stars": 26981,
-      "forks": 2757,
+      "pushedAt": "2026-12-16T11:10:35Z",
+      "updatedAt": "2026-12-17T01:55:53Z",
+      "stars": 26984,
+      "forks": 2759,
       "language": "Shell",
       "topics": [
         "a2a",
