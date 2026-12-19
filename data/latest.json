@@ -1,18 +1,36 @@
 {
-  "generatedAt": "2026-12-18T01:51:58.550Z",
-  "date": "2026-12-18",
+  "generatedAt": "2026-12-19T01:47:50.948Z",
+  "date": "2026-12-19",
   "mode": "daily",
   "scanCount": 1,
-  "firstScanAt": "2026-12-18T01:51:58.550Z",
-  "lastScanAt": "2026-12-18T01:51:58.550Z",
-  "newThisRun": 0,
+  "firstScanAt": "2026-12-19T01:47:50.948Z",
+  "lastScanAt": "2026-12-19T01:47:50.948Z",
+  "newThisRun": 1,
   "summary": {
     "newRepos": 0,
-    "updatedTrackedRepos": 0,
+    "updatedTrackedRepos": 1,
     "newDiscoveryItems": 0
   },
-  "changes": [],
-  "runChanges": [],
+  "changes": [
+    {
+      "type": "tracked-repo-updated",
+      "title": "modelcontextprotocol/servers",
+      "source": "https://github.com/modelcontextprotocol/servers",
+      "category": "Tracked Repo",
+      "detectedAt": "2026-12-19T01:47:50.948Z",
+      "detail": "Repository pushed date changed from 2026-12-13T09:08:17Z to 2026-12-18T07:16:32Z."
+    }
+  ],
+  "runChanges": [
+    {
+      "type": "tracked-repo-updated",
+      "title": "modelcontextprotocol/servers",
+      "source": "https://github.com/modelcontextprotocol/servers",
+      "category": "Tracked Repo",
+      "detectedAt": "2026-12-19T01:47:50.948Z",
+      "detail": "Repository pushed date changed from 2026-12-13T09:08:17Z to 2026-12-18T07:16:32Z."
+    }
+  ],
   "scanErrors": [],
   "trackedRepos": [
     {
@@ -23,8 +41,8 @@
       "description": "Official Code samples & snippets repository for Webex Contact Center APIs",
       "url": "https://github.com/WebexSamples/webex-contact-center-api-samples",
       "pushedAt": "2026-11-22T19:01:40Z",
-      "updatedAt": "2026-11-19T14:58:37Z",
-      "stars": 67,
+      "updatedAt": "2026-12-18T17:50:56Z",
+      "stars": 68,
       "forks": 49,
       "language": "CSS",
       "topics": [
@@ -323,10 +341,10 @@
       "owner": "modelcontextprotocol",
       "description": "Model Context Protocol Reference Servers",
       "url": "https://github.com/modelcontextprotocol/servers",
-      "pushedAt": "2026-12-13T09:08:17Z",
-      "updatedAt": "2026-12-18T01:20:42Z",
-      "stars": 92975,
-      "forks": 12086,
+      "pushedAt": "2026-12-18T07:16:32Z",
+      "updatedAt": "2026-12-19T01:15:41Z",
+      "stars": 93001,
+      "forks": 12088,
       "language": "TypeScript",
       "topics": [],
       "categories": [],
@@ -383,9 +401,9 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "url": "https://github.com/a2aproject/A2A",
       "pushedAt": "2026-12-16T11:10:35Z",
-      "updatedAt": "2026-12-17T20:29:51Z",
-      "stars": 26988,
-      "forks": 2759,
+      "updatedAt": "2026-12-18T22:27:12Z",
+      "stars": 27000,
+      "forks": 2762,
       "language": "Shell",
       "topics": [
         "a2a",
