@@ -3230,6 +3230,22 @@
       "lastScanAt": "2026-12-30T03:09:46.021Z",
       "scanCount": 1,
       "changes": []
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "firstScanAt": "2026-12-31T03:14:58.637Z",
+      "lastScanAt": "2026-12-31T03:14:58.637Z",
+      "scanCount": 1,
+      "changes": [
+        {
+          "type": "tracked-repo-updated",
+          "title": "modelcontextprotocol/servers",
+          "source": "https://github.com/modelcontextprotocol/servers",
+          "category": "Tracked Repo",
+          "detectedAt": "2026-12-31T03:14:58.637Z",
+          "detail": "Repository pushed date changed from 2026-12-26T01:33:07Z to 2026-12-31T03:04:54Z."
+        }
+      ]
     }
   }
 }
