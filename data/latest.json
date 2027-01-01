@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T03:14:58.637Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T03:24:53.157Z",
+  "date": "2027-01-01",
   "mode": "daily",
   "scanCount": 1,
-  "firstScanAt": "2026-12-31T03:14:58.637Z",
-  "lastScanAt": "2026-12-31T03:14:58.637Z",
-  "newThisRun": 1,
+  "firstScanAt": "2027-01-01T03:24:53.157Z",
+  "lastScanAt": "2027-01-01T03:24:53.157Z",
+  "newThisRun": 2,
   "summary": {
     "newRepos": 0,
-    "updatedTrackedRepos": 1,
+    "updatedTrackedRepos": 2,
     "newDiscoveryItems": 0
   },
   "changes": [
@@ -17,8 +17,16 @@
       "title": "modelcontextprotocol/servers",
       "source": "https://github.com/modelcontextprotocol/servers",
       "category": "Tracked Repo",
-      "detectedAt": "2026-12-31T03:14:58.637Z",
-      "detail": "Repository pushed date changed from 2026-12-26T01:33:07Z to 2026-12-31T03:04:54Z."
+      "detectedAt": "2027-01-01T03:24:53.157Z",
+      "detail": "Repository pushed date changed from 2026-12-31T03:04:54Z to 2026-12-31T05:07:41Z."
+    },
+    {
+      "type": "tracked-repo-updated",
+      "title": "a2aproject/A2A",
+      "source": "https://github.com/a2aproject/A2A",
+      "category": "MCP",
+      "detectedAt": "2027-01-01T03:24:53.157Z",
+      "detail": "Repository pushed date changed from 2026-12-16T11:10:35Z to 2027-01-01T00:08:25Z."
     }
   ],
   "runChanges": [
@@ -27,8 +35,16 @@
       "title": "modelcontextprotocol/servers",
       "source": "https://github.com/modelcontextprotocol/servers",
       "category": "Tracked Repo",
-      "detectedAt": "2026-12-31T03:14:58.637Z",
-      "detail": "Repository pushed date changed from 2026-12-26T01:33:07Z to 2026-12-31T03:04:54Z."
+      "detectedAt": "2027-01-01T03:24:53.157Z",
+      "detail": "Repository pushed date changed from 2026-12-31T03:04:54Z to 2026-12-31T05:07:41Z."
+    },
+    {
+      "type": "tracked-repo-updated",
+      "title": "a2aproject/A2A",
+      "source": "https://github.com/a2aproject/A2A",
+      "category": "MCP",
+      "detectedAt": "2027-01-01T03:24:53.157Z",
+      "detail": "Repository pushed date changed from 2026-12-16T11:10:35Z to 2027-01-01T00:08:25Z."
     }
   ],
   "scanErrors": [],
@@ -341,10 +357,10 @@
       "owner": "modelcontextprotocol",
       "description": "Model Context Protocol Reference Servers",
       "url": "https://github.com/modelcontextprotocol/servers",
-      "pushedAt": "2026-12-31T03:04:54Z",
-      "updatedAt": "2026-12-31T03:05:56Z",
-      "stars": 93326,
-      "forks": 12116,
+      "pushedAt": "2026-12-31T05:07:41Z",
+      "updatedAt": "2027-01-01T02:51:38Z",
+      "stars": 93347,
+      "forks": 12123,
       "language": "TypeScript",
       "topics": [],
       "categories": [],
@@ -400,10 +416,10 @@
       "owner": "a2aproject",
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "url": "https://github.com/a2aproject/A2A",
-      "pushedAt": "2026-12-16T11:10:35Z",
-      "updatedAt": "2026-12-31T03:02:18Z",
-      "stars": 27135,
-      "forks": 2800,
+      "pushedAt": "2027-01-01T00:08:25Z",
+      "updatedAt": "2027-01-01T01:20:29Z",
+      "stars": 27143,
+      "forks": 2805,
       "language": "Shell",
       "topics": [
         "a2a",
